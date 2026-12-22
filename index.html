@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">YourName</div>
+    <button id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="hero">
+    <img src="images/profile.svg" alt="Profile photo" width="150" height="150">
+    <h1>Hi, I'm Your Name</h1>
+    <p>Web Developer | B.Tech CSE Student</p>
+    <p>I build clean, responsive websites using HTML, CSS and JavaScript.</p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>Responsive Design</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="project"><h3>Personal Profile Page</h3><p>A semantic HTML5 profile page with table and links.</p></article>
+      <article class="project"><h3>Product Showcase</h3><p>Responsive product cards built with CSS Grid.</p></article>
+      <article class="project"><h3>Marks Calculator</h3><p>JavaScript app that calculates total, percentage and grade.</p></article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
+    <form id="contactForm">
+      <input type="text" id="cname" placeholder="Your name" required>
+      <input type="email" id="cemail" placeholder="Your email" required>
+      <textarea id="cmsg" rows="4" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+
+  <footer>&copy; 2026 Your Name</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
